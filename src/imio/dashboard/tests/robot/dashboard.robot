@@ -1,11 +1,10 @@
 *** Settings ***
-Documentation  imio.dashboard keywords, built on the ui_plone${PLONE_MAJOR}.robot keywords.
-...            Robot Framework 3.1 syntax (FOR ... END; shared with the Plone 4.3 environment, RF 3.2.2).
+Documentation  imio.dashboard keywords, built on the ui_plone6.robot keywords.
 ...            Fixture (testing.COMBINED_INDEX_FIXTURE): dashboard "Folder" (/folder), default collection "Folders" (the
 ...            Folders of the site), checkboxes criteria c10 (portal type) and c11 (review state, combined) in the
 ...            advanced section, on the index contained_types_and_states. Paths are relative to the site.
 ...            Selectors: eea.facetednavigation, collective.eeafaceted.* and this package.
-Resource  ui_plone${PLONE_MAJOR}.robot
+Resource  ui_plone6.robot
 
 
 *** Variables ***

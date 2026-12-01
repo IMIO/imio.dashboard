@@ -1,6 +1,6 @@
 *** Settings ***
 Documentation  imio.dashboard on a faceted dashboard: javascript options, combined indexes in the faceted
-...            configuration and in the faceted query. Version-independent: Plone selectors are in ui_plone*.robot.
+...            configuration and in the faceted query. Plone selectors are in ui_plone6.robot.
 Resource  dashboard.robot
 Test Setup  Open a manager browser
 Test Teardown  Close all browsers
