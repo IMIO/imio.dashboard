@@ -12,6 +12,8 @@ Changelog
   (old portlet, content, upgrade steps), the `two_tables` demo and the
   collective.js.iframeresizer dependency are removed.
   [chris-adam]
+- Dropped support for Python 3.10.
+  [chris-adam]
 
 
 2.12 (2023-07-07)
